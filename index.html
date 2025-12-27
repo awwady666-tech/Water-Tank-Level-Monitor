@@ -1,0 +1,94 @@
+<html>
+<head>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+        <div id="all">
+            <div id="work_area">
+                <div id="body">
+
+                    <div id="header">
+                        <h1 class="bbh-hegarty-regular" id="title-header">Water Tank Level Monitor</h1>
+                    </div>
+
+                    <div id="hight_part1">
+
+                        <div id="width_part1">
+                            <!--tank place-->
+                            <div id="tank">
+                                <div id="water">
+                                    
+                                </div>
+                                <h1 id="percent"></h1>
+                            </div>
+                        </div>
+
+                        <div id="width_part2">
+                            <!--levels place-->
+                            <div id="container-alerts">
+                                     <div class="iphone">
+                                            <div class="botton mute"></div>
+                                            <div class="botton vol-up"></div>
+                                            <div class="botton vol-down"></div>
+                                            <div class="botton power"></div>
+
+                                            <div class="screen">
+                                            <div class="status">
+                                                <div class="time">9:41</div>
+                                                <div class="icons">
+                                                <div class="dot"></div>
+                                                <div class="dot"></div>
+                                                <div class="dot"></div>
+                                                <div class="battery">
+                                                    <div class="level"></div>
+                                                </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="notch">
+                                                <div class="speaker"></div>
+                                                <div class="camera"></div>
+                                            </div>
+
+                                            <div class="content">
+                                                <h1 id="low">⚠️ Alert: Low Water Level</h1>
+                                                    <hr>
+                                                <h1 id="normal">🟢 Status: Normal</h1>
+                                                    <hr>
+                                                <h1 id="full">🔴 Warning: Full Tank</h1>
+                                                    <hr>
+
+                                            </div>
+
+                                            <div class="home-indicator"></div>
+                                            </div>
+                                        </div>
+                            </div>
+                            <!-- !! levels place -->
+                        </div>
+
+                    </div>
+
+                    <div id="hight_part2">
+                        <button  id="fill" type="button" class="btn btn-primary bbh-hegarty-regular" ">
+                            Fill Tank
+                        </button>
+                        <button id="drain" type="button" class="btn btn-danger bbh-hegarty-regular"">
+                            Drain Tank
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="./tank.js"></script>
+</html>
